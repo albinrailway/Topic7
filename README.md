@@ -1,8 +1,5 @@
 # Topic 7 - Practice Exercise: JavaFX + JDBC + PostgreSQL
 
-**CALAMBRO, Alvin Jan L.**
-**BSIT 2-2**
-
 ---
 
 ## Overview
